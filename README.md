@@ -1,6 +1,6 @@
 <div align="center">
 
-# Jaysanthosh
+# 𝗝𝗔𝗬𝗦𝗔𝗡𝗧𝗛𝗢𝗦𝗛
 
 **I build BrianOS — a polished, macOS-style Linux desktop for Arch.**
 
