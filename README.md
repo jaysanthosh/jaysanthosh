@@ -2,7 +2,7 @@
 
 # 𝗝𝗔𝗬𝗦𝗔𝗡𝗧𝗛𝗢𝗦𝗛
 
-**I build BrianOS — a polished, macOS-style Linux desktop for Arch.**
+**I built BrianOS — a polished, macOS-style Linux desktop for Arch.**
 
 C · Python · Web development · Linux desktop
 
