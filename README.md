@@ -123,7 +123,8 @@ A full desktop experience that pairs a patched **Hyprland** compositor with a **
 
 <img src="https://streak-stats.demolab.com?user=jaysanthosh&theme=tokyonight&hide_border=true&background=0D1117&ring=A78BFA&fire=38BDF8&currStreakLabel=A78BFA&sideLabels=E5E7EB&dates=94A3B8" alt="GitHub streak" />
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=jaysanthosh&theme=tokyo-night&bg_color=0D1117&color=38BDF8&line=A78BFA&point=FFFFFF&area=true&hide_border=true" alt="Contribution graph" width="100%" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=jaysanthosh&theme=tokyonight" alt="GitHub summary" width="100%" />
+
 
 </div>
 
