@@ -16,11 +16,13 @@
 <img src="https://img.shields.io/github/contributors/jaysanthosh/Brian-dots?style=flat-square&logo=github&label=Contributors&color=22C55E" alt="Contributors" />
 <img src="https://komarev.com/ghpvc/?username=jaysanthosh&style=flat-square&color=8B5CF6&label=Profile%20views" alt="Profile views" />
 
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=jaysanthosh&theme=tokyonight" alt="GitHub profile summary" width="100%" />
+
 </div>
 
 ---
 
-## Hey, I'm Jaysanthosh
+## About
 
 I build **BrianOS**, a complete macOS-style desktop for Arch Linux and Arch-based systems. I care about clean design, fast tools, smooth motion and installers that work on the first try.
 
@@ -64,6 +66,14 @@ A full desktop experience that pairs a patched **Hyprland** compositor with a **
 <p align="center">
   <a href="https://github.com/jaysanthosh/Brian-dots"><img src="https://img.shields.io/badge/Explore%20the%20code-%E2%86%92-0EA5E9?style=for-the-badge&labelColor=0D1117" alt="Explore BrianOS" /></a>
 </p>
+
+---
+
+## Design language
+
+- **Liquid Glass** — refraction, soft bevels and readable text on any wallpaper.
+- **Dynamic Island** — music, calendar, weather, timers, calls, notifications and live activity in one pill.
+- **Control Center** — draggable tiles, quick toggles, sliders and a clean editor.
 
 ---
 
