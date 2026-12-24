@@ -4,6 +4,8 @@
 
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=21&pause=1400&color=38BDF8&center=true&width=560&lines=Building+a+calm%2C+glassy+Linux+desktop.;Liquid+Glass.+Dynamic+Island.+Control+Center.;One+command+to+install.+Zero+compile." alt="Typing intro" /></a>
 
+<sub>Arch Linux · Hyprland · Quickshell · Liquid Glass · One-command install</sub>
+
 <p>
   <a href="https://github.com/jaysanthosh/Brian-dots"><img src="https://img.shields.io/badge/BrianOS-View%20project-0EA5E9?style=for-the-badge&logo=github&logoColor=white" alt="BrianOS" /></a>
   <a href="https://github.com/jaysanthosh/Brian-dots#quick-install"><img src="https://img.shields.io/badge/Install-one%20command-8B5CF6?style=for-the-badge&logo=gnubash&logoColor=white" alt="Install" /></a>
@@ -27,6 +29,15 @@ I build **BrianOS**, a complete macOS-style desktop for Arch Linux and Arch-base
 > **Small details make software feel natural.** A glass panel that stays readable. A hover state that feels right. A command that explains itself when something fails.
 
 I work across **C, Python, QML and the web**, and I ship the whole stack: compositor patches, the desktop shell, the daily apps, the installer, the updater and the docs.
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Liquid%20Glass-0EA5E9?style=flat-square" alt="Liquid Glass" />
+  <img src="https://img.shields.io/badge/Dynamic%20Island-8B5CF6?style=flat-square" alt="Dynamic Island" />
+  <img src="https://img.shields.io/badge/Control%20Center-22C55E?style=flat-square" alt="Control Center" />
+  <img src="https://img.shields.io/badge/Finder-F59E0B?style=flat-square" alt="Finder" />
+  <img src="https://img.shields.io/badge/Spotlight-38BDF8?style=flat-square" alt="Spotlight" />
+  <img src="https://img.shields.io/badge/Settings-A78BFA?style=flat-square" alt="Settings" />
+</p>
 
 ---
 
@@ -63,6 +74,7 @@ A full desktop experience that pairs a patched **Hyprland** compositor with a **
 
 <p align="center">
   <a href="https://github.com/jaysanthosh/Brian-dots"><img src="https://img.shields.io/badge/Explore%20the%20code-%E2%86%92-0EA5E9?style=for-the-badge&labelColor=0D1117" alt="Explore BrianOS" /></a>
+  <a href="https://github.com/jaysanthosh/Brian-dots"><img src="https://img.shields.io/badge/Star%20BrianOS-%E2%AD%90-F59E0B?style=for-the-badge&labelColor=0D1117" alt="Star BrianOS" /></a>
 </p>
 
 ---
