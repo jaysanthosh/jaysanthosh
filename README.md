@@ -47,6 +47,8 @@ I work across **C, Python, QML and the web**, and I ship the whole stack: compos
 
 A full desktop experience that pairs a patched **Hyprland** compositor with a **Quickshell** interface, Liquid Glass panels and a set of daily apps.
 
+<p align="center"><sub>Open source · GPL-3.0 · Arch Linux and Arch-based systems</sub></p>
+
 <p align="center">
   <a href="https://github.com/jaysanthosh/Brian-dots">
     <img src="https://raw.githubusercontent.com/jaysanthosh/Brian-dots/main/docs/screenshots/control-center.jpg" alt="BrianOS Control Center" width="100%" />
@@ -136,7 +138,6 @@ A full desktop experience that pairs a patched **Hyprland** compositor with a **
 <img src="https://streak-stats.demolab.com?user=jaysanthosh&theme=tokyonight&hide_border=true&background=0D1117&ring=A78BFA&fire=38BDF8&currStreakLabel=A78BFA&sideLabels=E5E7EB&dates=94A3B8" alt="GitHub streak" />
 
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=jaysanthosh&theme=tokyonight" alt="GitHub summary" width="100%" />
-
 
 </div>
 
