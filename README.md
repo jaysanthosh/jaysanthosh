@@ -79,6 +79,12 @@ A full desktop experience that pairs a patched **Hyprland** compositor with a **
   <a href="https://github.com/jaysanthosh/Brian-dots"><img src="https://img.shields.io/badge/Star%20BrianOS-%E2%AD%90-F59E0B?style=for-the-badge&labelColor=0D1117" alt="Star BrianOS" /></a>
 </p>
 
+**Try BrianOS in one command:**
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/jaysanthosh/Brian-dots/main/install.sh | bash
+```
+
 ---
 
 ## How I work
