@@ -18,13 +18,16 @@
 <img src="https://img.shields.io/github/contributors/jaysanthosh/Brian-dots?style=flat-square&logo=github&label=Contributors&color=22C55E" alt="Contributors" />
 <img src="https://komarev.com/ghpvc/?username=jaysanthosh&style=flat-square&color=8B5CF6&label=Profile%20views" alt="Profile views" />
 
+<p><sub><a href="#featured-project">Featured project</a> · <a href="#how-i-work">How I work</a> · <a href="#toolbox">Toolbox</a> · <a href="#github-pulse">GitHub pulse</a></sub></p>
+
 </div>
 
 ---
 
 ## Hey, I'm Jaysanthosh
 
-I build **BrianOS**, a complete macOS-style desktop for Arch Linux and Arch-based systems. I care about clean design, fast tools, smooth motion and installers that work on the first try.
+I build **BrianOS**, a complete macOS-style desktop for Arch Linux and Arch-based systems.
+I care about clean design, fast tools, smooth motion and installers that work on the first try.
 
 > **Small details make software feel natural.** A glass panel that stays readable. A hover state that feels right. A command that explains itself when something fails.
 
