@@ -166,6 +166,7 @@ curl -fsSL https://raw.githubusercontent.com/jaysanthosh/Brian-dots/main/install
   <a href="https://github.com/jaysanthosh"><img src="https://img.shields.io/badge/GitHub-@jaysanthosh-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
   <a href="https://github.com/jaysanthosh/Brian-dots"><img src="https://img.shields.io/badge/BrianOS-Repository-0EA5E9?style=for-the-badge&logo=github&logoColor=white" alt="BrianOS repository" /></a>
   <a href="https://github.com/jaysanthosh/Brian-dots/blob/main/docs/README.md"><img src="https://img.shields.io/badge/Docs-Read-22C55E?style=for-the-badge&logo=gitbook&logoColor=white" alt="BrianOS docs" /></a>
+  <a href="https://github.com/jaysanthosh/Brian-dots/blob/main/CONTRIBUTING.md"><img src="https://img.shields.io/badge/Contributing-Join%20in-8B5CF6?style=for-the-badge&logo=github&logoColor=white" alt="Contributing" /></a>
   <a href="https://github.com/jaysanthosh/Brian-dots/issues/new"><img src="https://img.shields.io/badge/Issues-Open-F59E0B?style=for-the-badge&logo=github&logoColor=white" alt="Open an issue" /></a>
 </p>
 
